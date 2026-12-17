@@ -24,7 +24,7 @@ Two free plugins on WordPress.org, built with the same architecture, standards a
 | Product | Free edition | Requires | Pro add-on |
 |:--|:--|:--|:--|
 | **[Login AWP](https://awp-software.com/products/login-awp/)**<br>Brands the WordPress login screen: logo, background, ready-made themes and a visual Style Builder. | **3.8.2** · GPL · [WordPress.org](https://wordpress.org/plugins/login-awp/) | WordPress 5.4+<br>PHP 7.4+ | — |
-| **[AWP Support Desk](https://awp-software.com/products/support-desk/)**<br>Support tickets inside your own WordPress database: customer portal, agent inbox, roles, notifications and private attachments. | **1.3.0** · GPL · [WordPress.org](https://wordpress.org/plugins/awp-support-desk/) | WordPress 6.6+<br>PHP 8.1+ | **1.1.0** · USD 49/year or USD 149 lifetime<br>one site |
+| **[AWP Support Desk](https://awp-software.com/products/support-desk/)**<br>Support tickets inside your own WordPress database: customer portal, agent inbox, roles, notifications and private attachments. | **1.3.0** · GPL · [WordPress.org](https://wordpress.org/plugins/awp-support-desk/) | WordPress 6.6+<br>PHP 8.1+ | **1.1.0** · year or lifetime<br>one site |
 
 **Login AWP** is visual customization. It is not a security plugin: it does not add two-factor authentication, limit login attempts or change the login URL.
 
